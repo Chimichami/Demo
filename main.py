@@ -19,3 +19,5 @@ print("Ahora, si queremos Data con el nombre de las columnas:")
 copia = pd.read_csv("db.csv")
 Data["Original Title"] = copia["Original Title"]
 print(Data)
+
+#esto es una demo waza
